@@ -285,9 +285,3 @@ def plot_combined_3d(ax, model, X, y):
     _label_3d_axes(ax)
     ax.set_title("Extension: probability field and decision plane")
     ax.legend(title="Observed species")
-
-
-# 本方案的 Task 4 使用 plot_combined_3d，因此不需要动画接口
-def draw_frame(ax, state, grid, shape, X, y):
-    """Optional animation hook; unused by the combined-view extension."""
-    pass
